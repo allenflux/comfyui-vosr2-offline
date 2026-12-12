@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-vosr2-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyUI-VOSR2 with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "0.4.3"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-vosr2-offline"
+Upstream = "https://github.com/ylchen333/ComfyUI-VOSR2.git"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI-VOSR2 (Offline)"
+Icon = ""
